@@ -153,6 +153,13 @@ pip install -r requirements.txt
 
 ---
 
+## 📥 Dataset & Models
+
+Due to size constraints, dataset and trained models are not included.
+
+- Dataset: Available upon request / Google Drive link
+- Models: Available upon request / Google Drive link
+
 ## ▶️ Run Modes
 
 ### 🟢 Script
